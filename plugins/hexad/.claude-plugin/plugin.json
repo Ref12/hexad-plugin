@@ -1,0 +1,16 @@
+{
+  "name": "hexad",
+  "version": "0.1.0",
+  "description": "Start, follow and answer sessions on your hexad server",
+  "author": {
+    "name": "Ref12"
+  },
+  "userConfig": {
+    "mcp_url": {
+      "type": "string",
+      "title": "hexad MCP address",
+      "description": "The full address of your hexad server's MCP endpoint, for example https://hexad.example.com/mcp",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "hexad",
+  "description": "Work with a hexad server from Claude",
+  "owner": {
+    "name": "Ref12"
+  },
+  "plugins": [
+    {
+      "name": "hexad",
+      "source": "./plugins/hexad",
+      "description": "Start, follow and answer sessions on your hexad server"
+    }
+  ]
+}
